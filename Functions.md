@@ -1,7 +1,7 @@
 # All Funcitons
 
 In this section all currently available functions are explained:
-the function can be used with `Robot.FunctionName` like in the BasicExample file:
+the function can be used with `Robot.FunctionName` like in the [BasicExample](https://github.com/TreexHD/robotSystem/blob/main/examples/basic_example.py) file:
 ```python
 from robotsystem.robot import *
 
@@ -48,6 +48,29 @@ if __name__ == "__main__":
         """
 ```
 > Wait **delay_in_ms** seconds
+
+### Debug
+```python
+    Robot.Debug.msg(content: str) -> None
+```
+> Print a simple message to the console.
+```python
+    Robot.Debug.info(content: str) -> None
+```
+> Print a **green** info message to the console.
+```python
+    Robot.Debug.okblue(content: str) -> None
+```
+> Print a **blue** ok message to the console
+```python
+    Robot.Debug.warning(content: str) -> None
+```
+> Print a **yellow** warning message to the console
+```python
+    Robot.Debug.error(content: str) -> None
+```
+> Print a **red** error message to the console
+
 ***
 <br/><br/>
 ## Setup functions
