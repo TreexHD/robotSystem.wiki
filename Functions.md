@@ -1,7 +1,38 @@
 # All Funcitons
 
 In this section all currently available functions are explained:
-the function can be used with `Robot.FunctionName`
+the function can be used with `Robot.FunctionName` like in the BasicExample file:
+```python
+from robotsystem.robot import *
+
+
+
+def setup():
+    """
+    your setup code here
+    """
+    Robot.Debug.msg("Hello World")
+
+
+def loop():
+    """
+    your logic code here
+    """
+
+
+if __name__ == "__main__":
+    Robot = Robot_()
+    setup()
+    Robot.Debug.okblue("Setup Complete...")
+    try:
+        while True:
+            Robot.update()
+            loop()
+    except BaseException as e:
+        Robot.Debug.error_imp("Stopped: " + str(e))
+        Robot.terminate()
+        exit(42)
+```
 
 ***
 <br/><br/>
