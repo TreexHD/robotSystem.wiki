@@ -55,6 +55,29 @@ Those functions should only be used during setup !!!
 ```
 > You can invert the values you use in the _move_ function automatically.
 
+### set_restart_callback
+```python
+    def set_restart_callback(self, func) -> None:
+        """
+        set the callback function on reset button press
+        :param func: the function name
+        :return:
+        """
+```
+> Parse only the NAME of your function as **func** Attribute. This function is called if the reset switch is pressed.
+
+### set_mode_callback
+```python
+    def set_mode_callback(self, func) -> None:
+        """
+        set the callback function on mode button press
+        :param func: the function name
+        :return:
+        """
+```
+> Parse only the NAME of your function as **func** Attribute. This function is called if the mode switch is pressed.
+
+
 ***
 <br/><br/>
 ## Standard functions
@@ -95,6 +118,72 @@ Those functions can be used every time.
 ```
 > get the distance for one of the 4 TOF Sensors. select the correct **pin** of the sensor.
 > WARNING: this function needs at least 10ms to complete!
+
+### set_servo_degree
+```python
+    def set_servo_degree(self, pin: int, degree: int) -> None:
+        """
+        set the angle of a specific servo with the pin 0-4
+        :param pin: the pin of the servo
+        :param degree: angle in degree
+        :return:
+        """
+```
+
+### set_servo_degree
+```python
+    def set_mode_led_on(self, on: bool=True) -> None:
+        """
+        set the mode led, to on or off
+        :param on: led on?
+        :return:
+        """
+```
+> Turn the Status LED on the PCB on or Off
+
+### set_digital
+```python
+    def set_digital(self, pin: int, value: int) -> None:
+        """
+        set the pwm value of D1-D3
+        :param pin: pin 1-3
+        :param value: 0-4096
+        :return:
+        """
+```
+
+### get_grayscale
+```python
+    def get_grayscale(self, pin: int) -> int:
+        """
+        get the grayscale data of one sensor
+        :param pin: the pin of the sensor (LL, L, M, ...)
+        :return: returns the value
+        """
+```
+> Get the exact value of a specific sensor. Use the nickname for the sensor e.g. `Robot.LL` for the **pin** attribute.
+
+### set_sensor_leds
+```python
+    def set_sensor_leds(self, colour: int) -> None:
+        """
+        set the colour of the sensor leds
+        :param colour: 0=off 1=red 2=green
+        :return:
+        """
+```
+
+### get_switch_value
+```python
+    def get_switch_value(self, sw_pin: int) -> int:
+        """
+        get the state of the switch
+        :param sw_pin: pin number (3 or 4)
+        :return: 1 or 0
+        """
+```
+
+
 
 
 
