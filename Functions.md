@@ -7,4 +7,4 @@ the function can be used with `Robot.FunctionName`
 ***
 
 ## Utility functions
-${\color{red}1.\\ delay}$
+# ${\color{red}1.\\ delay}$
