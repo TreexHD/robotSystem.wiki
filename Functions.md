@@ -130,7 +130,7 @@ Those functions can be used every time.
         """
 ```
 
-### set_servo_degree
+### set_mode_led_on
 ```python
     def set_mode_led_on(self, on: bool=True) -> None:
         """
