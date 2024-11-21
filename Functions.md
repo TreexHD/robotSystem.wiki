@@ -238,6 +238,29 @@ Those functions can be used every time.
         """
 ```
 
+# All Variables
+
+***
+
+### grayscale
+```python
+Robot.grayscale: int
+```
+> This Variable contains the current grayscale info for all Sensors from LL to RR in a compact int. It uses the following format
+> 1 = to black
+> 0 = to white
+> example: LL detects black all others white = 10000 <br/>
+> or: LL detects white all others black = 01111 = 1111 <br/>
+> LL L M R RR <br/>
+>  0  1  1  1  1
+
+### distance
+```python
+Robot.distance: int[None, -1, -1, -1, -1]
+```
+> This variable contains the constantly updating distances measured by the TOF sensors.
+> example: `Robot.distance[1]` returns the distance measured by the sensor on pin 1.  
+
 
 
 
