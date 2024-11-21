@@ -254,13 +254,23 @@ Robot.grayscale: int
 > LL L M R RR <br/>
 >  0  1  1  1  1
 
-### distance
+### distances
 ```python
-Robot.distance: int[None, -1, -1, -1, -1]
+Robot.distances: int[None, -1, -1, -1, -1]
 ```
 > This variable contains the constantly updating distances measured by the TOF sensors.
-> example: `Robot.distance[1]` returns the distance measured by the sensor on pin 1.  
+> example: `Robot.distances[1]` returns the distance measured by the sensor on pin 1.  
 
+### LL
+> This is the nickname for most left Sensor
+### L 
+> This is the nickname for the left Sensor
+### M 
+> This is the nickname for the middle Sensor
+### R
+> This is the nickname for the right Sensor
+### RR
+> This is the nickname for the most right Sensor
 
 
 
