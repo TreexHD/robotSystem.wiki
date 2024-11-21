@@ -11,6 +11,7 @@ def setup():
     """
     your setup code here
     """
+    Robot.set_motor_driver(False) # Using the tc1508a driver chip
     Robot.Debug.msg("Hello World")
 
 
