@@ -1,3 +1,3 @@
 ## Welcome to the robotSystem wiki!
 
-* [Function List](https://github.com/TreexHD/robotSystem/wiki/Functions)
+* [Robot Class](https://github.com/TreexHD/robotSystem/wiki/Robot-Class)
