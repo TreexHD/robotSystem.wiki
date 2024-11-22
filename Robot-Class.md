@@ -132,6 +132,15 @@ Those functions should only be used during setup !!!
 ```
 > Parse only the NAME of your function as **func** Attribute. This function is called if the mode switch is pressed.
 
+### set_pca_address
+```python
+    def set_pca_address(self, address: hex) -> None:
+         """
+         change the address of the pca9685 ic. use(hex value)
+         :return:
+         """
+```
+> if the pca9685 has a different i2c address than 0x60 change it with this function
 
 ***
 <br/><br/>
