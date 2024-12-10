@@ -90,6 +90,17 @@ Those functions should only be used during setup !!!
 > The threshold value has to be different for all 5 sensors because they are all slightly different.
 > Set the threshold for 1 sensor with the **pin** being the corresponding nickname e.g. `Robot.LL` or `Robot.R` and the threshold **value** somewhere between 0 and 4096
 
+### load_calibration
+```python
+     def load_calibration(self) -> None:
+     """
+     load the threshold values from the data.json file
+     :return:
+     """
+```
+>Use this function to load the sensor threshold values stored in the data.json file.
+> That file can be created with the start_calibration function!
+
 ### set_motor_driver
 ```python
     def set_motor_driver(self, chip: bool) -> None:
@@ -193,6 +204,16 @@ Those functions can be used every time.
         :return:
         """
 ```
+
+### start_calibration
+```python
+    def start_calibration(self) -> None:
+        """
+        start the sensor calibration sequenz
+        :return:
+        """
+```
+> This function is used to create the sensor threshold values automatically. After that, they are stored in the file data.json
 
 ### set_mode_led_on
 ```python
